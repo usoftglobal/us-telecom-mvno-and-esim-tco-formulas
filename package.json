@@ -1,0 +1,32 @@
+{
+  "name": "us-telecom-mvno-and-esim-tco-formulas",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript formulas for 24-month US broadband promo-cliff TCO, multi-line MVNO tax-adjusted bills, Live TV RSN fees, and 28-country eSIM $/GB math.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "demo": "node examples/demo.ts"
+  },
+  "keywords": [
+    "telecom",
+    "mvno",
+    "esim",
+    "broadband",
+    "tco",
+    "cord-cutting",
+    "roaming",
+    "typescript"
+  ],
+  "homepage": "https://planbillchart.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/usoftglobal/us-telecom-mvno-and-esim-tco-formulas.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
